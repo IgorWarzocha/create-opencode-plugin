@@ -1,0 +1,38 @@
+{
+  "name": "@howaboua/create-opencode-plugin",
+  "version": "1.0.1",
+  "description": "OpenCode workflow pack that generates plugins via /create-plugin",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "yaml": "^2.3.4"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "npm run lint && bun run build.ts",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "workflow",
+    "generator",
+    "create-plugin"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "file:///home/igorw/Work/opencode-plugins-dev/create-opencode-plugin/dist/index.js"
+  ]
+}
